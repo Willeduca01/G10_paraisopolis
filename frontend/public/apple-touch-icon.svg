@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <rect width="180" height="180" rx="28" fill="#0F1E36" />
+  <text
+    x="90"
+    y="102"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="60"
+    font-weight="800"
+    fill="#FFFFFF"
+  >
+    G10
+  </text>
+  <text
+    x="90"
+    y="136"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="2"
+    fill="#93C5FD"
+  >
+    FAVELAS
+  </text>
+</svg>
