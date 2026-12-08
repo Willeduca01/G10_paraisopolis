@@ -1,0 +1,20 @@
+name: Monitoramento de Disponibilidade (Uptime Check)
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar disponibilidade da URL pública (HTTP 200)
+        run: |
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" https://willeduca01.github.io/G10_paraisopolis/)
+          echo "HTTP Status recebido: $STATUS"
+          if [ "$STATUS" -ne 200 ]; then
+            echo "ALERTA: Aplicacao indisponivel (Status DOWN - HTTP $STATUS)"
+            exit 1
+          fi
+          echo "SUCESSO: Aplicacao online e operacional (Status UP - HTTP 200)"
